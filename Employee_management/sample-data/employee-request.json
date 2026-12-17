@@ -1,0 +1,21 @@
+{
+  "firstName": "Arun",
+  "lastName": "Kumar",
+  "email": "arun@gmail.com",
+  "mobileNumber": "9876543210",
+  "dateOfBirth": "1998-05-15",
+  "gender": "MALE",
+  "department": "IT",
+  "designation": "Software Developer",
+  "salary": 45000.0,
+  "joiningDate": "2027-12-31",
+  "employmentType": "FULL_TIME",
+  "experience": 3,
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "MongoDB"
+  ],
+  "pinCode": "600119",
+  "address": "Sholinganallur, Chennai, Tamil Nadu"
+}
