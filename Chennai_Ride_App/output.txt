@@ -1,0 +1,259 @@
+CHENNAI RIDE APP | Simulated working day 2026-12-18
+Registered 4 customers, 8 captains
+
+=== 1. Fare estimates at 09:10 ===
+Bike | 24.00 km | surge 1.1x | trip 52 min | pickup ETA 1 min | ₹185.93
+Auto | 24.00 km | surge 1.1x | trip 66 min | pickup ETA 21 min | ₹409.98
+Cab Economy | 24.00 km | surge 1.1x | trip 45 min | pickup ETA 1 min | ₹523.74
+Cab Premium | 24.00 km | surge 1.1x | trip 45 min | pickup ETA 20 min | ₹750.67
+
+=== 2. Cab Economy happy path, wallet ===
+Priya accepted; ETA 1 min
+RIDE-5001 Egmore → Tambaram [COMPLETED]
+09:10 | REQUESTED | Ride requested
+09:10 | CAPTAIN_ASSIGNED | Assigned Priya; ETA 1 min
+09:11 | CAPTAIN_ARRIVED | Captain at pickup
+09:11 | IN_PROGRESS | OTP verified; expected drop 09:56
+09:56 | IN_PROGRESS | Destination reached: Tambaram
+09:56 | COMPLETED | Paid by Wallet
+Distance 24.00 km | 45 min
+Base ₹50.00 | distance ₹335.95 | time ₹67.50 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹45.35 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹0.00 | subtotal ₹498.80 | GST ₹24.94 | TOTAL ₹523.74
+
+=== 3. Nearest captain rejects a long trip ===
+Prakash rejected: exceeds preferred distance
+Dev accepted; ETA 1 min
+RIDE-5002 Egmore → Chennai Airport [COMPLETED]
+10:21 | REQUESTED | Ride requested
+10:21 | CAPTAIN_ASSIGNED | Assigned Dev; ETA 1 min
+10:22 | CAPTAIN_ARRIVED | Captain at pickup
+10:22 | IN_PROGRESS | OTP verified; expected drop 10:51
+10:51 | IN_PROGRESS | Destination reached: Chennai Airport
+10:51 | COMPLETED | Paid by Wallet
+Distance 13.13 km | 29 min
+Base ₹15.00 | distance ₹65.65 | time ₹14.50 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹9.52 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹0.00 | subtotal ₹104.67 | GST ₹5.23 | TOTAL ₹109.90
+
+=== 4. Late cancellation; fee paid on next ride ===
+RIDE-5003 T. Nagar → Guindy [CANCELLED]
+11:16 | REQUESTED | Ride requested
+11:16 | CAPTAIN_ASSIGNED | Assigned Selvam; ETA 1 min
+11:20 | CANCELLED | CUSTOMER_CHANGED_PLANS; fee ₹30.00
+RIDE-5004 T. Nagar → Guindy [COMPLETED]
+11:20 | REQUESTED | Ride requested
+11:20 | CAPTAIN_ASSIGNED | Assigned Selvam; ETA 1 min
+11:21 | CAPTAIN_ARRIVED | Captain at pickup
+11:21 | IN_PROGRESS | OTP verified; expected drop 11:30
+11:30 | IN_PROGRESS | Destination reached: Guindy
+11:30 | COMPLETED | Paid by Wallet
+Distance 4.18 km | 9 min
+Base ₹25.00 | distance ₹46.00 | time ₹9.00 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹0.00 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹30.00 | subtotal ₹110.00 | GST ₹5.50 | TOTAL ₹115.50
+
+=== 5. No-show; carry fee forward ===
+RIDE-5005 Chennai Central → Egmore [CANCELLED]
+11:55 | REQUESTED | Ride requested
+11:55 | CAPTAIN_ASSIGNED | Assigned Prakash; ETA 1 min
+11:56 | CAPTAIN_ARRIVED | Captain at pickup
+12:01 | CANCELLED | CUSTOMER_NO_SHOW; fee ₹25.00
+RIDE-5006 Chennai Central → T. Nagar [COMPLETED]
+12:26 | REQUESTED | Ride requested
+12:26 | CAPTAIN_ASSIGNED | Assigned Priya; ETA 1 min
+12:27 | CAPTAIN_ARRIVED | Captain at pickup
+12:27 | IN_PROGRESS | OTP verified; expected drop 12:37
+12:37 | IN_PROGRESS | Destination reached: T. Nagar
+12:37 | COMPLETED | Paid by Wallet
+Distance 6.40 km | 10 min
+Base ₹50.00 | distance ₹89.63 | time ₹15.00 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹0.00 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹25.00 | subtotal ₹179.63 | GST ₹8.98 | TOTAL ₹188.61
+
+=== 6. OTP recovery and automatic cancellation ===
+Wrong OTP. Attempts left: 2
+Wrong OTP. Attempts left: 1
+RIDE-5007 Koyambedu → T. Nagar [COMPLETED]
+13:02 | REQUESTED | Ride requested
+13:02 | CAPTAIN_ASSIGNED | Assigned Farah; ETA 1 min
+13:03 | CAPTAIN_ARRIVED | Captain at pickup
+13:03 | CAPTAIN_ARRIVED | Wrong OTP; 2 attempts left
+13:03 | CAPTAIN_ARRIVED | Wrong OTP; 1 attempts left
+13:03 | IN_PROGRESS | OTP verified; expected drop 13:10
+13:10 | IN_PROGRESS | Destination reached: T. Nagar
+13:10 | COMPLETED | Paid by Wallet
+Distance 4.50 km | 7 min
+Base ₹80.00 | distance ₹90.03 | time ₹14.00 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹0.00 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹0.00 | subtotal ₹184.03 | GST ₹9.20 | TOTAL ₹193.23
+Wrong OTP. Attempts left: 2
+Wrong OTP. Attempts left: 1
+Wrong OTP. Attempts left: 0
+RIDE-5008 T. Nagar → Guindy [CANCELLED]
+13:10 | REQUESTED | Ride requested
+13:10 | CAPTAIN_ASSIGNED | Assigned Farah; ETA 1 min
+13:11 | CAPTAIN_ARRIVED | Captain at pickup
+13:11 | CAPTAIN_ARRIVED | Wrong OTP; 2 attempts left
+13:11 | CAPTAIN_ARRIVED | Wrong OTP; 1 attempts left
+13:11 | CAPTAIN_ARRIVED | Wrong OTP; 0 attempts left
+13:11 | CANCELLED | OTP_FAILED; fee ₹0.00
+
+=== 7. Destination change and early drop ===
+RIDE-5009 Egmore → Koyambedu [COMPLETED]
+13:36 | REQUESTED | Ride requested
+13:36 | CAPTAIN_ASSIGNED | Assigned Priya; ETA 1 min
+13:37 | CAPTAIN_ARRIVED | Captain at pickup
+13:37 | IN_PROGRESS | OTP verified; expected drop 13:44
+13:40 | IN_PROGRESS | Destination changed to Koyambedu
+13:48 | IN_PROGRESS | Destination reached: Koyambedu
+13:48 | COMPLETED | Paid by Wallet
+Distance 7.01 km | 11 min
+Base ₹50.00 | distance ₹98.18 | time ₹16.50 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹0.00 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹0.00 | subtotal ₹164.68 | GST ₹8.23 | TOTAL ₹172.91
+RIDE-5010 Koyambedu → Current ride position [COMPLETED]
+14:13 | REQUESTED | Ride requested
+14:13 | CAPTAIN_ASSIGNED | Assigned Farah; ETA 1 min
+14:14 | CAPTAIN_ARRIVED | Captain at pickup
+14:14 | IN_PROGRESS | OTP verified; expected drop 14:27
+14:18 | IN_PROGRESS | Trip ended early
+14:18 | COMPLETED | Paid by Wallet
+Distance 2.80 km | 4 min
+Base ₹80.00 | distance ₹55.97 | time ₹8.00 | minimum top-up ₹6.03
+Waiting ₹0.00 | surge ₹0.00 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹0.00 | subtotal ₹150.00 | GST ₹7.50 | TOTAL ₹157.50
+
+=== 8. UPI outage, booking refused, cash retry ===
+UPI: FAILED / PAYMENT_PENDING
+New booking refused: Pay outstanding ride first
+Cash retry: SUCCESS
+RIDE-5011 T. Nagar → Guindy [COMPLETED]
+14:43 | REQUESTED | Ride requested
+14:43 | CAPTAIN_ASSIGNED | Assigned Priya; ETA 1 min
+14:44 | CAPTAIN_ARRIVED | Captain at pickup
+14:44 | IN_PROGRESS | OTP verified; expected drop 14:51
+14:51 | IN_PROGRESS | Destination reached: Guindy
+14:51 | PAYMENT_PENDING | Payment failed: UPI bank outage
+14:51 | COMPLETED | Paid by Cash
+Distance 4.18 km | 7 min
+Base ₹50.00 | distance ₹58.54 | time ₹10.50 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹0.00 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹0.00 | subtotal ₹119.04 | GST ₹5.95 | TOTAL ₹124.99
+
+=== 9. Cash dues cross ₹500; blocked captain skipped ===
+Bala skipped: blocked for cash rides (owes ₹540.00)
+Selvam accepted; ETA 1 min
+Selvam now owes ₹524.56; blocked=true
+Second captain settles opening dues: ₹540.00
+Selvam skipped: blocked for cash rides (owes ₹524.56)
+Bala accepted; ETA 1 min
+RIDE-5013 T. Nagar → Guindy [COMPLETED]
+16:00 | REQUESTED | Ride requested
+16:00 | CAPTAIN_ASSIGNED | Assigned Bala; ETA 1 min
+16:01 | CAPTAIN_ARRIVED | Captain at pickup
+16:01 | IN_PROGRESS | OTP verified; expected drop 16:10
+16:10 | IN_PROGRESS | Destination reached: Guindy
+16:10 | COMPLETED | Paid by Cash
+Distance 4.18 km | 9 min
+Base ₹25.00 | distance ₹46.00 | time ₹9.00 | minimum top-up ₹0.00
+Waiting ₹0.00 | surge ₹0.00 | night ₹0.00 | coupon -₹0.00
+Previous fees ₹0.00 | subtotal ₹80.00 | GST ₹4.00 | TOTAL ₹84.00
+
+=== 10. Night ride and FIRSTRIDE coupon ===
+RIDE-5014 T. Nagar → Chennai Airport [COMPLETED]
+23:23 | REQUESTED | Ride requested
+23:23 | CAPTAIN_ASSIGNED | Assigned Selvam; ETA 1 min
+23:24 | CAPTAIN_ARRIVED | Captain at pickup
+23:30 | IN_PROGRESS | OTP verified; expected drop 23:48
+23:48 | IN_PROGRESS | Destination reached: Chennai Airport
+23:48 | COMPLETED | Paid by UPI
+Distance 8.66 km | 18 min
+Base ₹25.00 | distance ₹95.27 | time ₹18.00 | minimum top-up ₹0.00
+Waiting ₹3.00 | surge ₹0.00 | night ₹27.65 | coupon -₹50.00
+Previous fees ₹0.00 | subtotal ₹118.92 | GST ₹5.95 | TOTAL ₹124.87
+UPI reference 171889103202
+
+=== 11. Ratings, leaderboard and flagged captains ===
+Priya | 5.00 (4 ratings) | accepted 100%
+Farah | 5.00 (2 ratings) | accepted 100%
+Dev | 5.00 (1 ratings) | accepted 100%
+Bala | 4.67 (6 ratings) | accepted 100%
+Selvam | 3.63 (8 ratings) | accepted 100%
+Prakash | 0.00 (0 ratings) | accepted 50%
+Suresh | 0.00 (0 ratings) | accepted 0%
+Mani | 0.00 (0 ratings) | accepted 0%
+Flagged: [CAP-2003 Selvam (Captain)]
+Notification messages stored: 234
+Recent messages for Nila:
+Message[userId=CUS-1003, channel=PUSH, event=PAYMENT_SUCCESS, text=UPI reference 171889103202]
+Message[userId=CUS-1003, channel=SMS, event=PAYMENT_SUCCESS, text=UPI reference 171889103202]
+Message[userId=CUS-1003, channel=PUSH, event=RIDE_COMPLETED, text=Ride completed]
+Message[userId=CUS-1003, channel=SMS, event=RIDE_COMPLETED, text=Ride completed]
+Message[userId=CUS-1003, channel=WHATSAPP, event=RIDE_COMPLETED, text=Ride completed]
+
+=== 12. End-of-day accounting ===
+2026-12-18
+CAP-2001 Prakash: captain ₹20.00 | platform ₹5.00
+CAP-2002 Dev: captain ₹83.74 | platform ₹20.93
+CAP-2003 Selvam: captain ₹293.76 | platform ₹73.43
+CAP-2004 Bala: captain ₹64.00 | platform ₹16.00
+CAP-2005 Priya: captain ₹749.71 | platform ₹187.44
+CAP-2007 Farah: captain ₹267.22 | platform ₹66.81
+Paid ₹1,940.43 | captain earnings ₹1,478.43 | commission ₹369.61 | GST ₹92.39
+Cash ₹354.17 | digital ₹1,586.26
+Books balanced: YES
+Prakash | daily earnings ₹20.00 | dues ₹0.00
+Dev | daily earnings ₹83.74 | dues ₹0.00
+Selvam | daily earnings ₹293.76 | dues ₹524.56
+Bala | daily earnings ₹64.00 | dues ₹20.00
+Priya | daily earnings ₹749.71 | dues ₹29.76
+Suresh | daily earnings ₹0.00 | dues ₹0.00
+Farah | daily earnings ₹267.22 | dues ₹0.00
+Mani | daily earnings ₹0.00 | dues ₹0.00
+
+=== AUTOMATED SELF-CHECK ===
+PASS 1 Money HALF_UP
+PASS 2 negative result forbidden
+PASS 3 rejects non-TN registration
+PASS 4 Bike minimum fare
+PASS 5 worked example 1 ₹238.88
+PASS 6 worked example 2 ₹178.00
+PASS 7 peak hotspot surge 1.8
+PASS 8 zero supply surge 1.5
+PASS 9 active ride blocked
+PASS 10 four passengers on Auto rejected
+PASS 11 start while assigned rejected
+PASS 12 cancel moving ride rejected
+PASS 13 three wrong OTPs cancel with zero fee
+PASS 14 destination change only once
+PASS 15 free cancellation within two minutes
+PASS 16 insufficient wallet balance remains intact
+PASS 17 duplicate payment rejected
+PASS 18 ₹540 dues blocks cash match
+PASS 19 busy captain cannot go offline
+PASS 20 cancelled ride cannot be rated
+PASS 21 SMS excludes ride started
+PASS 22 OTP privacy
+PASS 23 immutable ride history
+PASS 24 Money equality by value
+PASS 25 balanced accounting after paid trip
+PASS 26 Haversine distance and labels
+PASS 27 outside service area rejected
+PASS 28 no teleporting to pickup
+PASS 29 no teleporting to drop
+PASS 30 single-use payment object
+PASS 31 UPI outage and retry
+PASS 32 late cancellation fee carried and cleared
+PASS 33 worked example 3 accounting and cash dues
+PASS 34 no-show requires five minutes
+PASS 35 rating once per side
+PASS 36 coupon is single-use
+PASS 37 rematch excludes withdrawing captain
+PASS 38 rejected offers stop at three
+PASS 39 flagged captain has five or more ratings below four
+PASS 40 UPI success includes twelve-digit reference
+PASS 41 early drop bills only actual route
+PASS 42 cancellation before dispatch is free
+PASS 43 optional notifier works via the same interface
+SelfCheck: 43 PASS, 0 FAIL
