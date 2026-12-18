@@ -1,0 +1,13 @@
+{
+  "name": "approval-workflow-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Role-aware approval workflow web client for the Spring Boot JWT MongoDB API",
+  "engines": {"node": ">=18"},
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

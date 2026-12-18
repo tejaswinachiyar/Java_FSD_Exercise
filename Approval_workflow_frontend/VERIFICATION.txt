@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> approval-workflow-frontend@1.0.0 test
+> node --test test/*.test.mjs
+
+✔ API client obtains CSRF then logs in using same-origin cookies (13.624383ms)
+✔ all request lifecycle and admin calls match the Spring Boot routes and methods (12.428534ms)
+✔ validation and login errors retain HTTP status and field-level details (3.375463ms)
+✔ same-origin proxy preserves multiple cookies, CSRF header, request JSON, status and query (163.47222ms)
+✔ offline backend produces friendly error (91.276487ms)
+✔ app renders a real sign-in screen if the backend returns 401 (43.912156ms)
+✔ app renders admin dashboard and escapes request titles from backend (84.779085ms)
+✔ owner creates paths for draft edit, submit, delete (3.144874ms)
+✔ non-owner cannot edit or delete draft (0.264423ms)
+✔ only assigned reviewer or admin can decide a pending assigned request (0.39668ms)
+✔ escalation requires expired SLA (1.87736ms)
+✔ reviewer can decide an unassigned pending request (0.3538ms)
+✔ admin closes decided request and archives closed requests (0.324746ms)
+✔ deleted requests are inert (0.255997ms)
+✔ enum lists match backend DTO values (0.346556ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 884.228163
